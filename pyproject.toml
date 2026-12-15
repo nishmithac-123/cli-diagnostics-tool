@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cli-diagnostics-tool"
+version = "1.0.0"
+description = "A command-line tool for checking developer environment health"
+requires-python = ">=3.10"
+
+[project.scripts]
+cli-diagnostics = "cli_diagnostics.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
